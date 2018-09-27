@@ -1,3 +1,5 @@
-Welcome to the bongocat-osu wiki!
+# Welcome to the bongocat-osu wiki!
 
-Index
+## Index:
+* [Configuration]()
+* [Developing information]()
