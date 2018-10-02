@@ -2,6 +2,7 @@ Upon first startup, the application will create a `config.json` file within the 
 
 ```json
 {
+    "mode": 1,
     "resolution": {
         "letterboxing": false,
         "width": 1920,
@@ -25,6 +26,9 @@ Upon first startup, the application will create a `config.json` file within the 
     }
 }
 ```
+
+## General
+`mode`: Current playing mode: `1` for osu!, `2` for osu!taiko, `3` for osu!catch, `4` for osu!mania. Currently, only value `1` is supported.
 
 ## Resolution
 * `letterboxing`: Whether osu! is using letterboxing or not.
