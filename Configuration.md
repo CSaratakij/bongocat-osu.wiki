@@ -14,13 +14,9 @@ Upon first startup, the application will create a `config.json` file within the 
         "green": 255,
         "blue": 255,
         "leftHanded": false,
-        "rgbArm": false,
-        "mouseXOffset": 0,
-        "mouseYOffset": 0,
-        "mouseScalar": 1,
-        "tabletXOffset": 11,
-        "tabletYOffset": -65,
-        "tabletScalar": 1
+        "offsetX": [0, 11],
+        "offsetY": [0, -65],
+        "scalar": [1, 1]
     },
     "osu": {
         "mouse": true,
@@ -40,7 +36,7 @@ Upon first startup, the application will create a `config.json` file within the 
 ## Decoration
 * `red`, `green`, `blue`: Desired background's RGB value.
 * `leftHanded`: Whether you are left-handed or not. If set to `true` then flip horizontally in OBS.
-* `rgbArm`: If set to `true`, the mouse holding paw will have the same color as the background.
+* `offsetX`, `offsetY`, `scalar`: Parameters to calibrate the device's position and scaling. The first integer in each list is for calibrating the mouse (i.e. `mouse.png`), while the second is for calibrating the tablet (i.e. `tablet.png`).
 
 ## osu! mode
 * `mouse`: Whether you are using a mouse.
