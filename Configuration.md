@@ -50,6 +50,7 @@ Upon first startup, the application will create a `config.json` file within the 
 * `mouse`: Whether you are using a mouse.
 * `key1`, `key2`: arrays containing virtual key-codes of your Key 1 and Key 2 accordingly. Use [this page](https://keycode.info/) to find your key-codes.
 For example, if `key1` contains 90 and 65 corresponding to Z and A key (i.e. `"key1": [90, 65]`), then each of these keys will trigger the left-key-press animation.
+
 *Warning*: `key1` and `key2` must not contain similar values.
 
 ## osu!taiko mode
@@ -57,4 +58,5 @@ For example, if `key1` contains 90 and 65 corresponding to Z and A key (i.e. `"k
 * `rightCentre`: an array containing virtual key-codes of your right centre key.
 * `leftRim`: an array containing virtual key-codes of your left rim key.
 * `rightRim`: an array containing virtual key-codes of your right rim key.
+
 *Warning*: `leftCentre` and `leftRim` must not contain similar values; `rightCentre` and `rightRim` must not contain similar values.
