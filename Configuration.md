@@ -1,4 +1,4 @@
-Upon first startup, the application will create a `config.json` file within the same folder as the _.exe_ file.
+Upon first startup, the application will create a `config.json` file within the same folder as the _.exe_ file. The default configuration is shown below.
 
 ```json
 {
@@ -11,24 +11,28 @@ Upon first startup, the application will create a `config.json` file within the 
         "verticalPosition": -100
     },
     "decoration": {
-        "red": 255,
-        "green": 255,
-        "blue": 255,
         "leftHanded": false,
+        "rgb": [255, 255, 255],
         "offsetX": [0, 11],
         "offsetY": [0, -65],
         "scalar": [1, 1]
     },
     "osu": {
         "mouse": true,
-        "key1": 90,
-        "key2": 88
+        "key1": [90],
+        "key2": [88]
+    },
+    "taiko": {
+        "leftCentre": [88],
+        "rightCentre": [67],
+        "leftRim": [90],
+        "rightRim": [86]
     }
 }
 ```
 
 ## General
-`mode`: Current playing mode: `1` for osu!, `2` for osu!taiko, `3` for osu!catch, `4` for osu!mania. Currently, only value `1` is supported.
+`mode`: Current playing mode: `1` for osu!, `2` for osu!taiko, `3` for osu!catch, `4` for osu!mania. Currently, only value `1` and `2` are supported.
 
 ## Resolution
 * `letterboxing`: Whether osu! is using letterboxing or not.
@@ -38,10 +42,19 @@ Upon first startup, the application will create a `config.json` file within the 
 * `verticalPosition`: osu! vertical position. Leave this at `0` if you're not using letterboxing.
 
 ## Decoration
-* `red`, `green`, `blue`: Desired background's RGB value.
-* `leftHanded`: Whether you are left-handed or not. If set to `true` then flip horizontally in OBS.
+* `leftHanded`: Whether you are left-handed or not. If set to `true` then flip the scene horizontally in OBS.
+* `rgb`: An array containing three values (red, green, blue respectively) describing the desired background's RGB values.
 * `offsetX`, `offsetY`, `scalar`: Parameters to calibrate the device's position and scaling. The first integer in each list is for calibrating the mouse (i.e. `mouse.png`), while the second is for calibrating the tablet (i.e. `tablet.png`).
 
 ## osu! mode
 * `mouse`: Whether you are using a mouse.
-* `key1`, `key2`: the virtual key-codes of your Key 1 and Key 2 accordingly. Use [this page](https://keycode.info/) to find your key-codes.
+* `key1`, `key2`: arrays containing virtual key-codes of your Key 1 and Key 2 accordingly. Use [this page](https://keycode.info/) to find your key-codes.
+For example, if `key1` contains 90 and 65 corresponding to Z and A key (i.e. `"key1": [90, 65]`), then each of these keys will trigger the left-key-press animation.
+*Warning*: `key1` and `key2` must not contain similar values.
+
+## osu!taiko mode
+* `leftCentre`: an array containing virtual key-codes of your left centre key.
+* `rightCentre`: an array containing virtual key-codes of your right centre key.
+* `leftRim`: an array containing virtual key-codes of your left rim key.
+* `rightRim`: an array containing virtual key-codes of your right rim key.
+*Warning*: `leftCentre` and `leftRim` must not contain similar values; `rightCentre` and `rightRim` must not contain similar values.
