@@ -27,12 +27,17 @@ Upon first startup, the application will create a `config.json` file within the 
         "rightCentre": [67],
         "leftRim": [90],
         "rightRim": [86]
+    },
+    "catch": {
+        "left": [37],
+        "right": [39],
+        "dash": [16]
     }
 }
 ```
 
 ## General
-`mode`: Current playing mode: `1` for osu!, `2` for osu!taiko, `3` for osu!catch, `4` for osu!mania. Currently, only value `1` and `2` are supported.
+`mode`: Current playing mode: `1` for osu!, `2` for osu!taiko, `3` for osu!catch, `4` for osu!mania. Currently, value `1`, '2', and `3` are supported.
 
 ## Resolution
 * `letterboxing`: Whether osu! is using letterboxing or not.
@@ -58,5 +63,10 @@ For example, if `key1` contains 90 and 65 corresponding to Z and A key (i.e. `"k
 * `rightCentre`: an array containing virtual key-codes of your right centre key.
 * `leftRim`: an array containing virtual key-codes of your left rim key.
 * `rightRim`: an array containing virtual key-codes of your right rim key.
+
+## osu!catch mode
+* `left`: an array containing virtual key-codes of your left key.
+* `right`: an array containing virtual key-codes of your right key.
+* `dash`: an array containing virtual key-codes of your dash key.
 
 *Warning*: `leftCentre` and `leftRim` must not contain similar values; `rightCentre` and `rightRim` must not contain similar values.
