@@ -64,9 +64,11 @@ For example, if `key1` contains 90 and 65 corresponding to Z and A key (i.e. `"k
 * `leftRim`: an array containing virtual key-codes of your left rim key.
 * `rightRim`: an array containing virtual key-codes of your right rim key.
 
+*Warning*: `leftCentre` and `leftRim` must not contain similar values; `rightCentre` and `rightRim` must not contain similar values.
+
 ## osu!catch mode
 * `left`: an array containing virtual key-codes of your left key.
 * `right`: an array containing virtual key-codes of your right key.
 * `dash`: an array containing virtual key-codes of your dash key.
 
-*Warning*: `leftCentre` and `leftRim` must not contain similar values; `rightCentre` and `rightRim` must not contain similar values.
+*Warning*: `left` and `right` must not contain similar values.
