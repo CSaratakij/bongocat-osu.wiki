@@ -1,4 +1,4 @@
-The following configurations is the default one. You can change which ever configurations you want to in the `config.json` file within the same folder as the `bongo.exe` file. For example:
+The following settings is the default one. You can change which ever configurations you want to in the `config.json` file within the same folder as the `bongo.exe` file. For example:
 
 ```json
 {
@@ -9,7 +9,7 @@ The following configurations is the default one. You can change which ever confi
 }
 ```
 
-will change the current playing mode to osu!taiko, set the background to dark blue, while maintaining every other default configurations.
+will change the current playing mode to osu!taiko, set the background to dark blue, while maintaining every other default configurations. Note that, if `config.json` is not found in the folder, the default settings is used.
 
 ```json
 {
