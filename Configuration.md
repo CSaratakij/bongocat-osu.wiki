@@ -1,4 +1,15 @@
-Upon first startup, the application will create a `config.json` file within the same folder as the _.exe_ file. The default configuration is shown below.
+The following configurations is the default one. You can change which ever configurations you want to in the `config.json` file within the same folder as the `bongo.exe` file. For example:
+
+```json
+{
+    "mode": 2,
+    "decoration": {
+        "rgb": [0, 0, 255]
+    }
+}
+```
+
+will change the current playing mode to osu!taiko, set the background to dark blue, while maintaining every other default configurations.
 
 ```json
 {
@@ -7,8 +18,8 @@ Upon first startup, the application will create a `config.json` file within the 
         "letterboxing": false,
         "width": 1920,
         "height": 1080,
-        "horizontalPosition": 100,
-        "verticalPosition": -100
+        "horizontalPosition": 0,
+        "verticalPosition": 0
     },
     "decoration": {
         "leftHanded": false,
@@ -20,7 +31,8 @@ Upon first startup, the application will create a `config.json` file within the 
     "osu": {
         "mouse": true,
         "key1": [90],
-        "key2": [88]
+        "key2": [88],
+        "smoke": [67]
     },
     "taiko": {
         "leftCentre": [88],
@@ -41,8 +53,8 @@ Upon first startup, the application will create a `config.json` file within the 
 
 ## Resolution
 * `letterboxing`: Whether osu! is using letterboxing or not.
-* `width`: osu! width resolution.
-* `height`: osu! height resolution.
+* `width`: osu! width resolution. (I highly recommend changing this one into your desired value)
+* `height`: osu! height resolution. (Also highly recommended to be changed)
 * `horizontalPosition`: osu! horizontal position. Leave this at `0` if you're not using letterboxing.
 * `verticalPosition`: osu! vertical position. Leave this at `0` if you're not using letterboxing.
 
@@ -55,6 +67,7 @@ Upon first startup, the application will create a `config.json` file within the 
 * `mouse`: Whether you are using a mouse.
 * `key1`, `key2`: arrays containing virtual key-codes of your Key 1 and Key 2 accordingly. Use [this page](https://keycode.info/) to find your key-codes.
 For example, if `key1` contains 90 and 65 corresponding to Z and A key (i.e. `"key1": [90, 65]`), then each of these keys will trigger the left-key-press animation.
+* `smoke`: arrays containing virtual key-codes of your smoke key.
 
 *Warning*: `key1` and `key2` must not contain similar values.
 
