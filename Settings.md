@@ -44,12 +44,15 @@ will change the current playing mode to osu!taiko, set the background to dark bl
         "left": [37],
         "right": [39],
         "dash": [16]
+    },
+    "mania": {
+        "key": [68, 70, 74, 75]
     }
 }
 ```
 
 ## General
-`mode`: Current playing mode: `1` for osu!, `2` for osu!taiko, `3` for osu!catch, `4` for osu!mania. Currently, value `1`, '2', and `3` are supported.
+`mode`: Current playing mode: `1` for osu!, `2` for osu!taiko, `3` for osu!catch, `4` for osu!mania. Currently, all values from `1` to `4` is supported.
 
 ## Resolution
 * `letterboxing`: Whether osu! is using letterboxing or not.
@@ -85,3 +88,7 @@ For example, if `key1` contains 90 and 65 corresponding to Z and A key (i.e. `"k
 * `dash`: an array containing virtual key-codes of your dash key.
 
 *Warning*: `left` and `right` must not contain similar values.
+
+## osu!mania mode
+Currently, only osu!mania 4K is supported.
+* `key`: an array containing 4 virtual key-codes of your mania bindings.
