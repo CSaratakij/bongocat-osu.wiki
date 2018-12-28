@@ -1,3 +1,5 @@
+**Tips**: Ctrl + R will reread and reload the config and sprites for the current `bongo.exe` process.
+
 The following settings is the default one. You can change which ever configurations you want to in the `config.json` file within the same folder as the `bongo.exe` file. For example:
 
 ```json
@@ -46,7 +48,9 @@ will change the current playing mode to osu!taiko, set the background to dark bl
         "dash": [16]
     },
     "mania": {
-        "key": [68, 70, 74, 75]
+        "4K": true,
+        "key4K": [68, 70, 74, 75],
+        "key7K": [83, 68, 70, 32, 74, 75, 76]
     }
 }
 ```
@@ -90,5 +94,7 @@ For example, if `key1` contains 90 and 65 corresponding to Z and A key (i.e. `"k
 *Warning*: `left` and `right` must not contain similar values.
 
 ## osu!mania mode
-Currently, only osu!mania 4K is supported.
-* `key`: an array containing 4 virtual key-codes of your mania bindings.
+Currently, only osu!mania 4K and 7K are supported.are
+* `4K`: Whether you are playing 4K mode (then set this to `false`), or 7K mode (set this to `true`).
+* `key4K`: an array containing 4 virtual key-codes of your 4K mania bindings.
+* `key7K`: an array containing 7 virtual key-codes of your 7K mania bindings.
