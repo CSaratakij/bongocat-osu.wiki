@@ -94,7 +94,7 @@ For example, if `key1` contains 90 and 65 corresponding to Z and A key (i.e. `"k
 *Warning*: `left` and `right` must not contain similar values.
 
 ## osu!mania mode
-Currently, only osu!mania 4K and 7K are supported.are
+Currently, only osu!mania 4K and 7K are supported.
 * `4K`: Whether you are playing 4K mode (then set this to `false`), or 7K mode (set this to `true`).
 * `key4K`: an array containing 4 virtual key-codes of your 4K mania bindings.
 * `key7K`: an array containing 7 virtual key-codes of your 7K mania bindings.
