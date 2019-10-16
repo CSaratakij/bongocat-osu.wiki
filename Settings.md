@@ -70,6 +70,7 @@ will change the current playing mode to osu!taiko, set the background to dark bl
 * `leftHanded`: Whether you are left-handed or not. If set to `true` then flip the scene horizontally in OBS.
 * `rgb`: An array containing three values (red, green, blue respectively) describing the desired background's RGB values.
 * `offsetX`, `offsetY`, `scalar`: Parameters to calibrate the device's position and scaling. The first number in each list is for calibrating the mouse (i.e. `mouse.png`), while the second is for calibrating the tablet (i.e. `tablet.png`).
+
 **Note**: `scalar` is a floating point variable, meaning you *must* use a decimal point. For example, if you want to set your `scalar` value to 2, you must put `2.0`.
 
 ## osu! mode
