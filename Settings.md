@@ -34,7 +34,8 @@ will change the current playing mode to osu!taiko, set the background to dark bl
         "mouse": true,
         "key1": [90],
         "key2": [88],
-        "smoke": [67]
+        "smoke": [67],
+        "wave": [86]
     },
     "taiko": {
         "leftCentre": [88],
@@ -76,8 +77,9 @@ will change the current playing mode to osu!taiko, set the background to dark bl
 * `key1`, `key2`: arrays containing virtual key-codes of your Key 1 and Key 2 accordingly. Use [this page](https://keycode.info/) to find your key-codes.
 For example, if `key1` contains 90 and 65 corresponding to Z and A key (i.e. `"key1": [90, 65]`), then each of these keys will trigger the left-key-press animation.
 * `smoke`: arrays containing virtual key-codes of your smoke key.
+* `wave`: arrays containing virtual key-codes of the waving bindings. 
 
-*Warning*: `key1` and `key2` must not contain similar values.
+*Warning*: `key1` and `key2` *and* `wave`  must not contain similar values. If you are having trouble with duplicate keybinds, try adding `"wave": []`.
 
 ## osu!taiko mode
 * `leftCentre`: an array containing virtual key-codes of your left centre key.
