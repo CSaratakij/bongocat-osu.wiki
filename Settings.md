@@ -33,6 +33,7 @@ will change the current playing mode to osu!taiko, set the background to dark bl
     "osu": {
         "mouse": true,
         "paw": [255, 255, 255],
+        "pawEdge": [0, 0, 0],
         "key1": [90],
         "key2": [88],
         "smoke": [67],
@@ -76,7 +77,8 @@ will change the current playing mode to osu!taiko, set the background to dark bl
 
 ## osu! mode
 * `mouse`: Whether you are using a mouse.
-* `paw`: An array containing three color parameters (red, green, and blue respectively) for modifying the color on the pointing device paw.
+* `paw`: An array containing three color parameters (red, green, and blue respectively) for modifying the interior color of the pointing device paw.
+* `pawEdge`: An array containing three color parameters (red, green, and blue respectively) for modifying the edge color of the pointing device paw.
 * `key1`, `key2`: arrays containing virtual key-codes of your Key 1 and Key 2 accordingly. Use [this page](https://keycode.info/) to find your key-codes.
 For example, if `key1` contains 90 and 65 corresponding to Z and A key (i.e. `"key1": [90, 65]`), then each of these keys will trigger the left-key-press animation.
 * `smoke`: arrays containing virtual key-codes of your smoke key.
