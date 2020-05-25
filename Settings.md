@@ -1,3 +1,5 @@
+**Important**: You can find your key-codes [here](https://keycode.info/). If you can't find what you are looking for (for example, mouse left or mouse right), or the key-code provided by the website doesn't trigger correctly, refer to [this guide](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) instead (remember that the numbers from this site are in hexadecimal, so you need to convert to base 10 to use with this program).
+
 **Tips**: Ctrl + R will reread and reload the config and sprites for the current `bongo.exe` process.
 
 The following settings is the default one. You can change which ever configurations you want to in the `config.json` file within the same folder as the `bongo.exe` file. For example:
@@ -79,7 +81,7 @@ will change the current playing mode to osu!taiko, set the background to dark bl
 * `mouse`: Whether you are using a mouse.
 * `paw`: An array containing three color parameters (red, green, and blue respectively) for modifying the interior color of the pointing device paw.
 * `pawEdge`: An array containing three color parameters (red, green, and blue respectively) for modifying the edge color of the pointing device paw.
-* `key1`, `key2`: arrays containing virtual key-codes of your Key 1 and Key 2 accordingly. Use [this page](https://keycode.info/) to find your key-codes.
+* `key1`, `key2`: arrays containing virtual key-codes of your Key 1 and Key 2 accordingly.
 For example, if `key1` contains 90 and 65 corresponding to Z and A key (i.e. `"key1": [90, 65]`), then each of these keys will trigger the left-key-press animation.
 * `smoke`: arrays containing virtual key-codes of your smoke key.
 * `wave`: arrays containing virtual key-codes of the waving bindings. 
