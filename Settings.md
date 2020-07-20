@@ -1,8 +1,10 @@
 **Important**: You can find your key-codes [here](https://keycode.info/). If you can't find what you are looking for (for example, mouse left or mouse right), or the key-code provided by the website doesn't trigger correctly, refer to [this guide](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) instead (remember that the numbers from this site are in hexadecimal, so you need to convert to base 10 to use with this program).
 
+**Important**: If you want to add custom mode, please refer to [this page](https://github.com/kuroni/bongocat-osu/wiki/Custom-mode).
+
 **Tips**: Ctrl + R will reread and reload the config and sprites for the current `bongo.exe` process.
 
-The following settings is the default one. You can change which ever configurations you want to in the `config.json` file within the same folder as the `bongo.exe` file. For example:
+The following settings are the default one. You can change whichever configurations you want to in the `config.json` file within the same folder as the `bongo.exe` file. For example:
 
 ```json
 {
@@ -13,7 +15,7 @@ The following settings is the default one. You can change which ever configurati
 }
 ```
 
-will change the current playing mode to osu!taiko, set the background to dark blue, while maintaining every other default configurations. Note that, if `config.json` is not found in the folder, the default settings is used.
+will change the current playing mode to osu!taiko, set the background to dark blue, while maintaining every other default configurations. Note that, if `config.json` is not found in the folder, the default settings are used.
 
 ```json
 {
@@ -61,7 +63,7 @@ will change the current playing mode to osu!taiko, set the background to dark bl
 ```
 
 ## General
-`mode`: Current playing mode: `1` for osu!, `2` for osu!taiko, `3` for osu!catch, `4` for osu!mania. Currently, all values from `1` to `4` is supported.
+`mode`: Current playing mode: `1` for osu!, `2` for osu!taiko, `3` for osu!catch, `4` for osu!mania, `5` for the custom mode.
 
 ## Resolution
 * `letterboxing`: Whether osu! is using letterboxing or not.
@@ -75,7 +77,7 @@ will change the current playing mode to osu!taiko, set the background to dark bl
 * `rgb`: An array containing three values (red, green, blue respectively) describing the desired background's RGB values.
 * `offsetX`, `offsetY`, `scalar`: Parameters to calibrate the device's position and scaling. The first number in each list is for calibrating the mouse (i.e. `mouse.png`), while the second is for calibrating the tablet (i.e. `tablet.png`).
 
-**Note**: `scalar` is a floating point variable, meaning you *must* use a decimal point. For example, if you want to set your `scalar` value to 2, you must put `2.0`.
+**Note**: `scalar` is a floating-point variable, meaning you *must* use a decimal point. For example, if you want to set your `scalar` value to 2, you must put `2.0`.
 
 ## osu! mode
 * `mouse`: Whether you are using a mouse.
@@ -108,3 +110,5 @@ Currently, only osu!mania 4K and 7K are supported.
 * `4K`: Whether you are playing 4K mode (then set this to `false`), or 7K mode (set this to `true`).
 * `key4K`: an array containing 4 virtual key-codes of your 4K mania bindings.
 * `key7K`: an array containing 7 virtual key-codes of your 7K mania bindings.
+
+## Custom mode
