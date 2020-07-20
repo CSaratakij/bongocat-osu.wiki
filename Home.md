@@ -1,4 +1,4 @@
-Welcome to the bongocat-osu wiki!
+**Welcome to the bongocat-osu wiki!**
 
 You can find the latest release [here](https://github.com/kuroni/bongocat-osu/releases).
 
